@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+<title id="title">No Random Redirects — No URL Roulette icon</title><desc id="desc">A redirect roulette wheel is stopped, leaving one steady exit route.</desc>
+<defs><linearGradient id="iconbg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#193543"/><stop offset="1" stop-color="#1e334b"/></linearGradient></defs>
+<rect width="512" height="512" rx="64" fill="url(#iconbg)"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="256" cy="256" r="145" stroke="#71e2cb" stroke-width="15" opacity=".9"/>
+  <path d="M256 111v68m0 154v68M111 256h70m150 0h70M154 154l49 49m106 106 49 49M358 154l-49 49m-106 106-49 49" stroke="#b4c5cf" stroke-width="11" opacity=".62"/>
+  <path d="M256 126v81m0 98v81M126 256h81m98 0h81" stroke="#ffc56b" stroke-width="11" opacity=".9"/>
+  <circle cx="256" cy="256" r="59" fill="#193543" stroke="#ffc56b" stroke-width="14"/>
+  <path d="M256 256 359 153" stroke="#f7fafb" stroke-width="17"/>
+  <path d="m322 153 37 0 0 37" stroke="#f7fafb" stroke-width="17"/>
+  <path d="M181 331 145 367m0-36 36 36" stroke="#ff8e72" stroke-width="13"/>
+</g>
+<metadata>Vector-only artwork. Typography not used. No embedded raster images or external resources.</metadata>
+</svg>

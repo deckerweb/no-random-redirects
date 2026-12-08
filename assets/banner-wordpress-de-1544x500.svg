@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1544" height="500" viewBox="0 112.746 1280 414.508" role="img" aria-labelledby="title desc">
+<title id="title">No Random Redirects — Deutsch GitHub banner, No URL Roulette</title>
+<desc id="desc">A roulette wheel stops; the outgoing route becomes a single steady path.</desc>
+<defs>
+ <linearGradient id="background" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#132e3a"/><stop offset="1" stop-color="#1e334b"/></linearGradient>
+ <linearGradient id="iconbg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#193543"/><stop offset="1" stop-color="#1e334b"/></linearGradient>
+ <filter id="softshadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="14" stdDeviation="17" flood-color="#07101d" flood-opacity=".24"/></filter>
+</defs>
+<rect width="1280" height="640" fill="url(#background)"/>
+<circle cx="1050" cy="320" r="238" fill="none" stroke="#71e2cb" stroke-width="2" opacity=".09"/><circle cx="1050" cy="320" r="178" fill="none" stroke="#ffc56b" stroke-width="2" opacity=".12"/><path d="M970 122 1120 520M1220 160 885 480" stroke="#b4c5cf" stroke-width="2" opacity=".07"/>
+<g transform="translate(196 210)" filter="url(#softshadow)"><rect width="224" height="224" rx="32" fill="url(#iconbg)"/><g transform="scale(.4375)"><g fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="256" cy="256" r="145" stroke="#71e2cb" stroke-width="15" opacity=".9"/>
+  <path d="M256 111v68m0 154v68M111 256h70m150 0h70M154 154l49 49m106 106 49 49M358 154l-49 49m-106 106-49 49" stroke="#b4c5cf" stroke-width="11" opacity=".62"/>
+  <path d="M256 126v81m0 98v81M126 256h81m98 0h81" stroke="#ffc56b" stroke-width="11" opacity=".9"/>
+  <circle cx="256" cy="256" r="59" fill="#193543" stroke="#ffc56b" stroke-width="14"/>
+  <path d="M256 256 359 153" stroke="#f7fafb" stroke-width="17"/>
+  <path d="m322 153 37 0 0 37" stroke="#f7fafb" stroke-width="17"/>
+  <path d="M181 331 145 367m0-36 36 36" stroke="#ff8e72" stroke-width="13"/>
+</g></g></g>
+<g font-family="Verdana, DejaVu Sans, sans-serif">
+ <text x="470" y="302" fill="#f8fafc" font-size="58" font-weight="700" letter-spacing="-1.6">No Random Redirects</text>
+ <path d="M472 332h76" stroke="#ffc56b" stroke-width="6" stroke-linecap="round"/>
+ <text x="472" y="390" fill="#c5d5dc" font-size="27" font-weight="400">Schluss mit dem Weiterleitungs-Roulette.</text>
+ <text x="472" y="438" fill="#ffc56b" font-size="15" font-weight="700" letter-spacing="3">DECKERWEB</text>
+</g>
+<metadata>Original artwork; native SVG shapes and text only. No embedded raster images, embedded fonts, or external resources. PNGs and WordPress crop are rendered from this source. Typeface declaration: local generic sans-serif stack (Verdana, DejaVu Sans, sans-serif).</metadata>
+</svg>

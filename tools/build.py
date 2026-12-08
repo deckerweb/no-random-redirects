@@ -1,6 +1,9 @@
 """Build the plugin ZIP, standalone MU file, and six paste-ready PHP sources."""
 
 import argparse
+import base64
+import hashlib
+import json
 import re
 from pathlib import Path
 from zipfile import ZIP_DEFLATED, ZipFile
@@ -16,6 +19,40 @@ MANAGERS = {
     "scripts-organizer": ("Scripts Organizer", 'Choose PHP and the "Everywhere" trigger.'),
     "advanced-scripts": ("Advanced Scripts", "Choose PHP and an early site-wide trigger."),
 }
+
+
+def import_formats(body):
+    """Match the native schemas used by the three free snippet managers."""
+    title = "No Random Redirects"
+    description = "Disable native random content redirects in WordPress 7.2 and later."
+    tags = ["wordpress", "redirects"]
+    return {
+        "code-snippets": {
+            "generator": "Code Snippets",
+            "snippets": [{
+                "name": title, "desc": description, "code": body,
+                "tags": tags, "scope": "global", "active": False,
+            }],
+        },
+        "fluent-snippets": {
+            "file_type": "fluent_code_snippets", "version": "10.58", "snippets_count": 1,
+            "snippets": [{
+                "code": base64.b64encode(body.encode()).decode(),
+                "code_hash": hashlib.md5(body.encode(), usedforsecurity=False).hexdigest(),
+                "info": {
+                    "name": title, "description": description, "type": "PHP",
+                    "status": "draft", "priority": 10, "run_at": "all",
+                    "condition": {"status": "no", "run_if": "assertive", "items": [[]]},
+                },
+            }],
+        },
+        "wpcode-lite": [{
+            "title": title, "code": body, "code_type": "php", "location": "everywhere",
+            "auto_insert": 1, "insert_number": 1, "use_rules": False, "rules": [],
+            "priority": 10, "location_extra": "", "shortcode_attributes": [],
+            "tags": tags, "note": description, "cloud_id": False, "custom_shortcode": "",
+        }],
+    }
 
 
 def main():
@@ -52,7 +89,14 @@ def main():
                 " */\n\n"
                 f"{body}"
             )
-            archive.writestr(f"{PLUGIN}-{slug}.php", snippet)
+            name = f"{PLUGIN}-{slug}.php"
+            (destination / name).write_text(snippet, encoding="utf-8")
+            archive.writestr(name, snippet)
+        for slug, data in import_formats(body).items():
+            name = f"{PLUGIN}-{slug}.json"
+            content = json.dumps(data, ensure_ascii=False, indent=2) + "\n"
+            (destination / name).write_text(content, encoding="utf-8")
+            archive.writestr(name, content)
         archive.write(ROOT / "LICENSE.txt", "LICENSE.txt")
         archive.write(ROOT / "INSTALLATION.md", "INSTALLATION.md")
 

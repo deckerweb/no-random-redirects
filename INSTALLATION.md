@@ -21,6 +21,8 @@ Choose one installation method.
 | Scripts Organizer | PHP, Everywhere trigger |
 | Advanced Scripts | PHP, an early site-wide trigger such as `plugins_loaded` if offered by your version |
 
+Code Snippets, FluentSnippets and WPCode Lite also have dedicated JSON imports. In Advanced Scripts, use the Code Snippets JSON with its Code Snippets importer. Review the site-wide execution setting and activate the snippet after importing.
+
 After enabling or removing the plugin or snippet, go to **Settings → Permalinks → Save Changes** on each affected site. Keep your existing permalink structure. This regenerates stored rewrite rules. Purge any page or CDN cache that still serves a previous redirect. Ordinary pages and redirects from other plugins may still respond at the same URLs.
 
 Updates are manual. Upload the replacement plugin ZIP, replace the MU file, or update your existing snippet with the matching download from GitHub Releases. To restore the WordPress feature, deactivate the regular plugin or snippet, or remove the MU file, then save permalinks again.
@@ -43,6 +45,8 @@ Wähle eine Installationsart.
 | WPCodeBox 2 | PHP, automatische Ausführung, Run Everywhere |
 | Scripts Organizer | PHP, Trigger Everywhere |
 | Advanced Scripts | PHP, früher websiteweiter Trigger wie `plugins_loaded`, sofern in deiner Version verfügbar |
+
+Für Code Snippets, FluentSnippets und WPCode Lite gibt es auch eigene JSON-Importdateien. In Advanced Scripts verwendest du die Code-Snippets-Datei über dessen Code-Snippets-Import. Prüfe danach den websiteweiten Ausführungsbereich und aktiviere das Snippet.
 
 Öffne nach dem Aktivieren oder Entfernen auf jeder betroffenen Website **Einstellungen → Permalinks → Änderungen speichern**. Behalte deine bisherige Linkstruktur bei. WordPress baut so die gespeicherten Rewrite-Regeln neu auf. Leere den Seiten- oder CDN-Cache, falls er eine frühere Weiterleitung ausliefert. Normale Seiten und Weiterleitungen anderer Plugins können unter denselben Adressen weiterhin erreichbar sein.
 
