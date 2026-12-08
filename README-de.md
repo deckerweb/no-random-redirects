@@ -10,6 +10,8 @@
 
 Version **0.1.0** · Plugin-Voraussetzungen **WordPress 7.0+**, **PHP 8.3+** · Zufallsweiterleitungen **ab WordPress 7.2**
 
+Erfolgreich mit WordPress 7.2 getestet.
+
 [Website](https://deckerwebplugins.com/de/bonus/no-random-redirects/) · [Wiki](https://github.com/deckerweb/no-random-redirects/wiki) · [GitHub Releases](https://github.com/deckerweb/no-random-redirects/releases)
 
 - [Downloads](#downloads)
