@@ -16,6 +16,7 @@ Successfully tested with WordPress 7.2.
 
 - [Downloads](#downloads)
 - [Installation](#installation)
+- [Video walkthrough](#video-walkthrough)
 - [FAQ](#faq)
 - [Changelog](#changelog)
 
@@ -47,6 +48,10 @@ Choose one edition. Install and activate the plugin ZIP, place the MU file direc
 ## How it works
 
 The plugin registers the core filter early in the request. The filter also stops WordPress from generating new random rewrite rules and hides the random-base field in Permalink Settings.
+
+## Video walkthrough
+
+[![Watch the English video on YouTube](https://i.ytimg.com/vi/ealDKMl2ybw/hqdefault.jpg)](https://www.youtube.com/watch?v=ealDKMl2ybw)
 
 ## FAQ
 

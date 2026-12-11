@@ -16,6 +16,7 @@ Erfolgreich mit WordPress 7.2 getestet.
 
 - [Downloads](#downloads)
 - [Installation](#installation)
+- [Video-Anleitung](#video-anleitung)
 - [Häufige Fragen](#häufige-fragen)
 - [Changelog](#changelog)
 
@@ -47,6 +48,10 @@ Wähle eine Variante. Installiere und aktiviere das Plugin-ZIP, lege die MU-Date
 ## So funktioniert es
 
 Das Plugin registriert den Core-Filter früh beim Laden von WordPress. Der Filter verhindert auch, dass WordPress neue Random-Regeln erzeugt, und blendet das Feld für die Random-Basis in den Permalink-Einstellungen aus.
+
+## Video-Anleitung
+
+[![Deutsche Video-Anleitung auf YouTube ansehen](https://i.ytimg.com/vi/zfI9spHxWew/hqdefault.jpg)](https://www.youtube.com/watch?v=zfI9spHxWew)
 
 ## Häufige Fragen
 
