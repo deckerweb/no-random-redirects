@@ -51,7 +51,7 @@ The plugin registers the core filter early in the request. The filter also stops
 
 ## Video walkthrough
 
-[![Watch the English video on YouTube](https://i.ytimg.com/vi/ealDKMl2ybw/hqdefault.jpg)](https://www.youtube.com/watch?v=ealDKMl2ybw)
+[![Watch the English video on YouTube](assets/video-preview-en.svg)](https://www.youtube.com/watch?v=ealDKMl2ybw)
 
 ## FAQ
 

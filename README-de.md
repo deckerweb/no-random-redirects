@@ -51,7 +51,7 @@ Das Plugin registriert den Core-Filter früh beim Laden von WordPress. Der Filte
 
 ## Video-Anleitung
 
-[![Deutsche Video-Anleitung auf YouTube ansehen](https://i.ytimg.com/vi/zfI9spHxWew/hqdefault.jpg)](https://www.youtube.com/watch?v=zfI9spHxWew)
+[![Deutsche Video-Anleitung auf YouTube ansehen](assets/video-preview-de.svg)](https://www.youtube.com/watch?v=zfI9spHxWew)
 
 ## Häufige Fragen
 
